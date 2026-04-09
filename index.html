@@ -49,7 +49,8 @@
 
     <button id="submitBtn" onclick="resetPassword()">Reset Password</button>
     <div id="message"></div>
-    <a href="applications.html" class="back">← Back to Login</a>
+    <a href="https://login-topaz-iota.vercel.app/" class="back">← Back to Login</a>
+
 </div>
 
 <script>
@@ -88,7 +89,8 @@
             showMsg(data.message, data.success ? 'success' : 'error');
 
             if (data.success) {
-                setTimeout(() => window.location.href = 'applications.html', 2500);
+                setTimeout(() => window.location.href = 'https://login-topaz-iota.vercel.app/', 2500);
+
             }
         } catch {
             showMsg('Network error. Please try again.', 'error');
